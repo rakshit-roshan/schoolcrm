@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>City Montessori School | Best CBSE School in Patna City</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Baloo+2:wght@400..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .scrolling-ticker {
+            display: flex;
+            white-space: nowrap;
+            animation: ticker 30s linear infinite;
+        }
+
+        @keyframes ticker {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 200px;
+            gap: 16px;
+        }
+
+        .masonry-item:nth-child(2n) {
+            grid-row: span 2;
+        }
+
+        .masonry-item:nth-child(3n) {
+            grid-row: span 1.5;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#faf8ff",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#291800",
+                        "surface-container": "#eeedf6",
+                        "secondary-container": "#fe6a19",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb955",
+                        "on-tertiary-container": "#f8a826",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2f3037",
+                        "surface-variant": "#e2e1eb",
+                        "secondary-fixed-dim": "#ffb596",
+                        "surface-container-high": "#e8e7f1",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdbcd",
+                        "surface": "#faf8ff",
+                        "on-secondary-fixed": "#360f00",
+                        "on-error-container": "#93000a",
+                        "primary": "#002886",
+                        "on-secondary-container": "#591e00",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#1a3faa",
+                        "on-primary-container": "#a3b5ff",
+                        "outline": "#747684",
+                        "on-surface": "#1a1b22",
+                        "on-primary-fixed": "#001551",
+                        "tertiary-container": "#664100",
+                        "on-background": "#1a1b22",
+                        "on-primary-fixed-variant": "#163ca7",
+                        "tertiary-fixed": "#ffddb4",
+                        "surface-container-low": "#f4f2fc",
+                        "on-surface-variant": "#444653",
+                        "inverse-primary": "#b7c4ff",
+                        "inverse-on-surface": "#f1f0f9",
+                        "surface-tint": "#3656c0",
+                        "surface-dim": "#dad9e2",
+                        "primary-fixed": "#dce1ff",
+                        "surface-container-highest": "#e2e1eb",
+                        "on-secondary-fixed-variant": "#7d2d00",
+                        "surface-bright": "#faf8ff",
+                        "tertiary": "#482d00",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c4c5d5",
+                        "secondary": "#a43e00",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "on-tertiary-fixed-variant": "#633f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "section-gap": "40px",
+                        "margin-desktop": "64px",
+                        "container-max-width": "1280px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["DM Sans"],
+                        "label-sm": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-display": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "baloo": ["Baloo 2"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "700" }],
+                        "headline-display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+    <!-- 1. Top Announcement Bar -->
+    <div class="bg-primary-container text-on-primary h-10 flex items-center overflow-hidden sticky top-0 z-[60]">
+        <div class="scrolling-ticker flex items-center space-x-12 px-margin-mobile w-full">
+            <span class="font-label-md flex items-center gap-2"><span
+                    class="material-symbols-outlined text-secondary-fixed">campaign</span> 🎉 Admission Open
+                2025–26</span>
+            <span class="font-label-md flex items-center gap-2"><span class="material-symbols-outlined">call</span> 📞
+                Call Now: +91 98765-43210</span>
+            <span class="font-label-md flex items-center gap-2"><span
+                    class="material-symbols-outlined text-tertiary-fixed">trophy</span> 🏆 100% Board Result 2024</span>
+            <span class="font-label-md flex items-center gap-2"><span class="material-symbols-outlined">mail</span>
+                info@cmspatnacity.org</span>
+            <!-- Duplicated for seamless loop -->
+            <span class="font-label-md flex items-center gap-2">🎉 Admission Open 2025–26</span>
+            <span class="font-label-md flex items-center gap-2">📞 Call Now: +91 98765-43210</span>
+            <span class="font-label-md flex items-center gap-2">🏆 100% Board Result 2024</span>
+        </div>
+    </div>
+    <!-- 2. Navigation Bar -->
+    <header class="bg-surface/75 backdrop-blur-md border-b border-outline-variant/20 shadow-sm sticky top-[40px] z-50">
+        <nav
+            class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max-width mx-auto">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl">
+                    C</div>
+                <div>
+                    <h1 class="font-headline-md text-primary leading-tight">City Montessori School</h1>
+                    <p class="text-[10px] tracking-widest uppercase font-bold text-secondary">CBSE Affiliated • Patna
+                        City
+                    </p>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center space-x-6">
+                <a class="text-primary font-bold border-b-2 border-secondary-container pb-1 font-label-md"
+                    href="#">Home</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#">About</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md"
+                    href="#">Academics</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md"
+                    href="#">Admissions</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md"
+                    href="#">Facilities</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#">Notice
+                    Board</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button
+                    class="hidden sm:flex px-4 py-2 border-2 border-primary text-primary rounded-lg font-label-md hover:bg-primary/5 transition-all active:scale-95">Inquire</button>
+                <button
+                    class="px-6 py-2 bg-primary text-on-primary rounded-lg font-label-md shadow-md hover:shadow-lg transition-all active:scale-95">Apply
+                    Now</button>
+                <button class="lg:hidden text-primary"><span class="material-symbols-outlined">menu</span></button>
+            </div>
+        </nav>
+    </header>
+    <!-- 3. Hero Section -->
+    <section class="relative bg-surface overflow-hidden py-section-gap">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+        <div
+            class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-gutter items-center">
+            <div class="reveal">
+                <span
+                    class="inline-flex items-center gap-2 bg-secondary-fixed text-on-secondary-fixed px-4 py-1.5 rounded-full font-label-sm mb-6 shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">workspace_premium</span> ⭐ Best School Award —
+                    Patna 2024
+                </span>
+                <h2 class="font-headline-display text-on-surface mb-6">A School That Builds <span
+                        class="text-primary italic">Character</span>, Confidence &amp; <span
+                        class="text-secondary">Champions</span></h2>
+                <p class="font-body-lg text-on-surface-variant mb-8 max-w-lg">
+                    CBSE Affiliated English Medium School in Patna City. Nurturing global citizens through holistic
+                    education and moral values since 1998.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 mb-10">
+                    <button
+                        class="px-8 py-4 bg-secondary-container text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 flex items-center justify-center gap-2">
+                        Apply for Admission 2025–26 <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                    <button
+                        class="px-8 py-4 border-2 border-outline-variant text-on-surface font-semibold rounded-xl hover:bg-surface-container transition-all flex items-center justify-center gap-2">
+                        Talk to Admission Desk <span class="material-symbols-outlined">support_agent</span>
+                    </button>
+                </div>
+                <div class="flex flex-wrap items-center gap-8 border-t border-outline-variant/30 pt-8">
+                    <div>
+                        <p class="font-headline-md text-primary stat-counter">3,200+</p>
+                        <p class="font-label-sm text-on-surface-variant">Global Alumni</p>
+                    </div>
+                    <div class="w-px h-10 bg-outline-variant/50"></div>
+                    <div>
+                        <p class="font-headline-md text-primary stat-counter">26 Years</p>
+                        <p class="font-label-sm text-on-surface-variant">of Excellence</p>
+                    </div>
+                    <div class="w-px h-10 bg-outline-variant/50"></div>
+                    <div>
+                        <p class="font-headline-md text-primary">CBSE</p>
+                        <p class="font-label-sm text-on-surface-variant">Affiliation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative reveal">
+                <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-8 border-white">
+                    <img alt="School Campus" class="w-full h-auto object-cover rounded-3xl"
+                        data-alt="A grand view of the City Montessori School campus in Patna City, showing the beautiful white-and-blue school building with arched balconies."
+                        src="photos/school_hero_cleaned.png" />
+                </div>
+                <!-- Floating Cards -->
+                <div
+                    class="absolute -top-4 -left-4 bg-white p-4 rounded-2xl shadow-xl z-20 flex items-center gap-3 animate-bounce">
+                    <div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center text-white">
+                        <span class="material-symbols-outlined">celebration</span>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xs">Admission Open</p>
+                        <p class="text-[10px] text-on-surface-variant">Limited Seats Available</p>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-primary p-5 rounded-2xl shadow-xl z-20 text-white">
+                    <p class="text-3xl font-bold stat-counter">98.4%</p>
+                    <p class="text-xs opacity-80 uppercase tracking-wider">Board Result</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 4. Quick Info Strip -->
+    <section class="bg-primary py-8">
+        <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+                <div class="flex items-center gap-4 text-white">
+                    <span class="material-symbols-outlined text-3xl text-secondary-fixed">schedule</span>
+                    <div>
+                        <p class="font-bold">School Timings</p>
+                        <p class="text-sm opacity-80">Mon-Sat 7:30-2:00</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 text-white">
+                    <span class="material-symbols-outlined text-3xl text-secondary-fixed">payments</span>
+                    <div>
+                        <p class="font-bold">Fee Payment</p>
+                        <p class="text-sm opacity-80">Fast &amp; Online</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 text-white">
+                    <span class="material-symbols-outlined text-3xl text-secondary-fixed">app_shortcut</span>
+                    <div>
+                        <p class="font-bold">Parent App</p>
+                        <p class="text-sm opacity-80">Track Progress</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 text-white">
+                    <span class="material-symbols-outlined text-3xl text-secondary-fixed">assignment_late</span>
+                    <div>
+                        <p class="font-bold">Circular Board</p>
+                        <p class="text-sm opacity-80">Daily Updates</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 5. About Section -->
+    <section class="py-section-gap bg-surface">
+        <div
+            class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center">
+            <div class="grid grid-cols-2 gap-4 reveal">
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-secondary flex flex-col items-center text-center">
+                    <span class="font-headline-display text-primary stat-counter">3,200</span>
+                    <span class="font-label-md text-on-surface-variant">Active Students</span>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-primary flex flex-col items-center text-center mt-8">
+                    <span class="font-headline-display text-secondary stat-counter">120+</span>
+                    <span class="font-label-md text-on-surface-variant">Expert Faculty</span>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-primary flex flex-col items-center text-center -mt-4">
+                    <span class="font-headline-display text-secondary stat-counter">26</span>
+                    <span class="font-label-md text-on-surface-variant">Years Legacy</span>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-secondary flex flex-col items-center text-center mt-4">
+                    <span class="font-headline-display text-primary stat-counter">98.4%</span>
+                    <span class="font-label-md text-on-surface-variant">Highest Result</span>
+                </div>
+            </div>
+            <div class="reveal">
+                <h6 class="font-label-md text-secondary uppercase tracking-[0.2em] mb-4">Our Legacy</h6>
+                <h3 class="font-headline-lg text-on-surface mb-6">World-Class Infrastructure for Local Excellence</h3>
+                <p class="font-body-md text-on-surface-variant mb-8">
+                    Our campus in the heart of Patna City is designed to inspire. From AC classrooms and
+                    state-of-the-art Science Labs to digital Smart Boards, every corner of City Montessori School is
+                    dedicated to providing a premium learning experience.
+                </p>
+                <div class="bg-surface-container-low p-8 rounded-3xl relative">
+                    <span
+                        class="material-symbols-outlined text-primary-container/20 text-6xl absolute top-4 right-4">format_quote</span>
+                    <p class="font-body-lg italic text-on-surface mb-6 leading-relaxed">
+                        "We believe every child carries a spark. Our mission is to ignite that spark into a flame of
+                        curiosity, discipline, and achievement that lasts a lifetime."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-14 rounded-full border-2 border-secondary overflow-hidden">
+                            <img alt="Principal"
+                                data-alt="A professional portrait of an Indian woman principal in her late 40s, wearing an elegant cream-colored saree. She is smiling warmly with a background of a tidy school office. The lighting is soft and flattering, emphasizing her kind yet authoritative personality in a corporate light-mode setting."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdsqjr7hXSwvKq6lDz65R5xUxi43kZfDwFgP02kM-nKREdEQQ0ZJV-9vLf0wGT2oFmqyV5Fzc53bEPuxlVNzmco-t6hj_hUlZDT2aiKkJ9-IH8m9v4XryBTtiDJPbAYA6bkANhgGLXQD4-L3QRC7gcUGkEccn0FeRVIg6IwKYdNdPPY93Sc_pWDEeOBLAgHvQTY3YBs293VtgadE_fe4ZzZrnHTeacjUYxEGk1ChRfOMEpZI39NL9V4F4CGf5xL-uh8_WeVZGGiq4" />
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary">Mrs. Sunita Deshpande</p>
+                            <p class="text-sm text-on-surface-variant">Principal, City Montessori School</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 6. Academics -->
+    <section class="py-section-gap bg-surface-container-lowest">
+        <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="text-center mb-16 reveal">
+                <h3 class="font-headline-lg text-primary mb-4">Academic Programs</h3>
+                <p class="max-w-2xl mx-auto text-on-surface-variant">Comprehensive curriculum designed to bridge the gap
+                    between traditional learning and 21st-century skills.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">child_care</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Pre-Primary</h4>
+                    <p class="text-on-surface-variant mb-6">Nursery to UKG focus on activity-based learning and social
+                        development.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">school</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Primary School</h4>
+                    <p class="text-on-surface-variant mb-6">Grades I-V emphasizing foundational literacy, numeracy, and
+                        environmental studies.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">menu_book</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Middle School</h4>
+                    <p class="text-on-surface-variant mb-6">Grades VI-VIII focusing on integrated science and language
+                        proficiency.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+                <!-- Card 4, 5, 6 etc simplified for space -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">architecture</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Secondary</h4>
+                    <p class="text-on-surface-variant mb-6">Grades IX-X preparation for CBSE board examinations and
+                        career counseling.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">psychology</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Senior Secondary</h4>
+                    <p class="text-on-surface-variant mb-6">Grades XI-XII specialized streams in Science, Commerce, and
+                        Humanities.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 hover:shadow-xl transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-3xl">handyman</span>
+                    </div>
+                    <h4 class="font-headline-md mb-3">Vocational</h4>
+                    <p class="text-on-surface-variant mb-6">Skills in AI, Coding, Robotics, and Entrepreneurship for
+                        future readiness.</p>
+                    <a class="text-primary font-bold flex items-center gap-2 group-hover:translate-x-2 transition-transform"
+                        href="#">Explore Curriculum <span class="material-symbols-outlined">arrow_right_alt</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 7. Facilities -->
+    <section class="py-section-gap bg-surface overflow-hidden">
+        <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+            <h3 class="font-headline-lg text-primary text-center mb-16 reveal">State-of-the-art Facilities</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 reveal">
+                <!-- Facility Cards -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A modern chemistry laboratory with glass beakers and scientific equipment in a bright, clean school setting. The lighting is crisp and natural, highlighting the professional academic atmosphere."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL9plgadnqYZ59goTrhRIM0uPWJ7oX_Vpfpdj4_oQDLsDFJLZWrxSxevtuyhr-ZMcuYeYM4Pqy_j2jAJGAENW1gU-EJbGCUd0lk1bozsKi9veYaUk_emMaCvdln55uqIGZykty2j8L5qyYGXvfSlAsR4FMEcQkkEY2MC34ihWlPUlN624dpkGqZqEBK_AR1-SVXODL48Hz_mZ3vs5d3LJhlpDNDTsb02xtAdNLamjmnPzcubjslOxY9LgOgK-Bto4SclGNt0CRWyE" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Science Lab</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A clean, modern computer lab with rows of sleek desktop computers and ergonomic chairs in a school setting. Bright overhead lighting creates a professional, tech-focused learning environment."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlxct2-_2Nv2R9pjaIvCq-y0Q0yuozgrNRxpRD3uoqUfcGd48RMKoSMrAcHuKdyvvO63KyWEG8BNZPkakFJ8rlEa_KZ0YukL6ue17JAdGxTeCSLLq0I7aOpZHE9PQ_4IVzicVxCQPWsUVGPKzXvJsqOp6MGYjnPzGOPzHoQD9LQR4EzJ5VPQq18jhzei1mhP9iVFsNj-5cxUuIr5J4NT0h2a4_2RRRF0Ldw5t3qNgqDld9NO6MkYcMp99qwyoZEA8JDCPP_LKIYPo" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Computer Lab</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A large school library with tall wooden shelves filled with books and study tables in the center. Sunlight filters through large windows, creating a peaceful and academic ambiance."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK-FgunXu8e1KjNaj-0WsqPgHAXmV5DG7KWMJv7CfeivnHZYfM3WI_Knc_1yRAAqg3ZFWutqamMTcaZfMONnrX0hjgeUucMyANL_OkZ9C3ZmdyGLFVbA4wbRBdIpQHeUUQIN3Z57f_Jeer97KNKMVX4Mwy6gfdCJOczuxGg0pbCUm4bGXyDtAXl5ErFMg3XXvwDXo1p2-tirc2vv8rbT0l5DjwMrJMtuKG_JGESHyYN9umehTAm9gyJxpomQfrohOV1YB8XDKVttE" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Library</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A vast green sports ground with a athletic track and goal posts under a bright blue sky. The scene is full of energy and health, emphasizing the school's focus on sports and physical education."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAis9N5tPMtOPVYFoQkFoq8iR2sUiXlt3hrsUHMoXFlPj7jqIKzXwphx6I2CDZ87HBeNJSZRa2e6rdcrYq6gRRL7lPUkNRvT8keqchtnNKdBOnWQ1YbVtuWfF97NwWepv4Y89ieNqm8rdg7venfn3nK1p3GA1w8esGe43IP0uzBqiWE9KzePsprgly11UjWsnuRf28uhyhJAf4vjO4Efp6XNi7LP36FmOg1gVWHpj3SVcqgrdkt1a5SztXH4QNBw9o-Lt7O4dxnjOI" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Sports Ground</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A vibrant art and craft room in a school, filled with colorful supplies, easels, and student artworks. The room is brightly lit, inspiring creativity and joy in a modern educational space."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2RZO4KOf49FNqB7aRpR7jyQXULfRfJALSHmgfW_DtoaEK4jf2BSnkEH7GLSXNBNsBjdlFu-l5d6Cb6_zZbSbwPzhzqr_OMW8p6KsUFIIKIHkufFXx_45eM_kUzXrLVL7jLtddIFnKuDysSlOV01A_hMhSPNAWj68v-hy1tKeAVLldZPXQ2SEH56wSEKnE1MaQmV0Bvc7KpRvs7Kq-ipJF9bJ_bvvjF7MAqshOWXPlYgmm7HZvImh7yGD6Q7PePYhiNhqni4SawkA" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Art &amp; Craft</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A music room in a school featuring various instruments like keyboards, guitars, and drums. The lighting is soft and focused, creating a sophisticated and artistic atmosphere for music education."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcaL9ni11wizFoOm_-8WrHdJDohWG-LTa5qk_lZHT5Kd0einATI-R25-xq0PlbHcKsa42g2t9OFLBk1wqgbvTUKNq9Sr0g0nGihyI895I5mHRsbFvcvvR23EhbEq-bQMjGWUwQP55hzYgiWNGf9TLYOe3oOCVd4GYSXdXCP0oqUCLjPAdgTFv0prMjNdir9i7hGjT0FIO_vpMm8QCpy6QLbgaIXXvhcu54U0lZXPiPX99Wkk6M9XilNIhPGDyHC0qUADnfmty3dfo" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Music Room</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A fleet of yellow school buses parked in an organized line at the school gate. The bright sunlight and clean surroundings suggest safety and reliable transportation services."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3GsyN0IKFio16mM1OUifB1hOXq1_SZ4byiCW3mut6638b0WF7N6h9O2a4Biw6fmgrjJnfdE8vPzQSoxylkApVsDEOR_9cklX_195bIje8m_PdcIowH8m5nhA168JscOn6vINJo-iEqCdCBrbmO7_s98tkK6ymTUbLBCm5j8Y57N6k-iRDnzbS_5DbqEtiY5zhQCjnO1Vt9_DvNM_q82AcMRAMq7B21N0ndB_5JyAWPi5omofQdOSYtutr2Z0A1ECqfLQTH67rdAs" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">School Bus</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl aspect-square">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        data-alt="A clean and well-equipped medical room in a school with a medical bed and first-aid supplies. The cool, bright lighting emphasizes a sterile, safe, and professional care environment."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe6BrLmWmB6ltdfJTyvuWl6Yn5bUxkkLSKQv2JwwVNQ1OV-8VelCAJpAm0wGyMgL2lEsgniyWWrB3Pe0PJhU7l_BImhqnpTDYXotO9EoCtOaVPbO1BzUgvkQ96c03XBe7y_i6Hkb1Fj4vddRaQwuLISbL1WSSKO6-8wCj5jpBSf0bElIhnqNnB68FZZsXsLTAzMW4D3F4dbLK9-1B2StIvV6HR95lPeCcDeG5Y9sPHbUJGqKYzCW3h3Zn5o9HPFb3T9Q5Gw2vUCu8" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent flex items-end p-4">
+                        <p class="text-white font-bold">Medical Room</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 8. Notice Board & Calendar -->
+    <section class="py-section-gap bg-surface-container-low">
+        <div
+            class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop grid lg:grid-cols-3 gap-gutter">
+            <!-- Notices -->
+            <div class="lg:col-span-2 reveal">
+                <div class="bg-white rounded-3xl shadow-sm overflow-hidden h-full flex flex-col">
+                    <div class="bg-primary p-6 text-white flex justify-between items-center">
+                        <h4 class="font-headline-md flex items-center gap-2"><span
+                                class="material-symbols-outlined">notifications_active</span> Notice Board</h4>
+                        <a class="text-xs uppercase tracking-widest font-bold opacity-80 hover:opacity-100"
+                            href="#">View All</a>
+                    </div>
+                    <div class="flex-1 p-6 space-y-6 overflow-y-auto max-h-[500px]">
+                        <div
+                            class="flex gap-4 group cursor-pointer border-b border-outline-variant/30 pb-6 last:border-0">
+                            <div
+                                class="flex-shrink-0 w-16 h-16 bg-secondary-fixed rounded-2xl flex flex-col items-center justify-center text-on-secondary-fixed">
+                                <span class="text-xl font-bold">25</span>
+                                <span class="text-[10px] uppercase font-bold">Jan</span>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-on-surface group-hover:text-primary transition-colors mb-1">
+                                    Parent-Teacher Meeting (PTM)</h5>
+                                <p class="text-sm text-on-surface-variant">PTM for Grades I to XII scheduled between
+                                    9:00 AM to 1:00 PM. Presence mandatory.</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex gap-4 group cursor-pointer border-b border-outline-variant/30 pb-6 last:border-0">
+                            <div
+                                class="flex-shrink-0 w-16 h-16 bg-primary-fixed rounded-2xl flex flex-col items-center justify-center text-on-primary-fixed">
+                                <span class="text-xl font-bold">26</span>
+                                <span class="text-[10px] uppercase font-bold">Jan</span>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-on-surface group-hover:text-primary transition-colors mb-1">
+                                    Republic Day Celebration</h5>
+                                <p class="text-sm text-on-surface-variant">Flag hoisting ceremony at 8:00 AM. Students
+                                    must attend in full white uniform.</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex gap-4 group cursor-pointer border-b border-outline-variant/30 pb-6 last:border-0">
+                            <div
+                                class="flex-shrink-0 w-16 h-16 bg-tertiary-fixed rounded-2xl flex flex-col items-center justify-center text-on-tertiary-fixed">
+                                <span class="text-xl font-bold">10</span>
+                                <span class="text-[10px] uppercase font-bold">Feb</span>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-on-surface group-hover:text-primary transition-colors mb-1">
+                                    Annual Sports Day 2025</h5>
+                                <p class="text-sm text-on-surface-variant">Grand finale of Inter-House competitions at
+                                    District Stadium. Details inside.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Mini Calendar -->
+            <div class="reveal">
+                <div class="bg-white rounded-3xl shadow-sm p-6">
+                    <h4 class="font-bold text-on-surface mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">calendar_month</span> Events Calendar
+                    </h4>
+                    <div class="grid grid-cols-7 gap-2 text-center text-xs font-bold text-on-surface-variant mb-4">
+                        <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                    </div>
+                    <div class="grid grid-cols-7 gap-2 text-center text-sm">
+                        <!-- Simplified Calendar for Visuals -->
+                        <span class="p-2 opacity-30">28</span><span class="p-2 opacity-30">29</span><span
+                            class="p-2 opacity-30">30</span><span class="p-2 opacity-30">31</span>
+                        <span class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">1</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">2</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">3</span>
+                        <span class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">4</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">5</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">6</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">7</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">8</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">9</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">10</span>
+                        <span class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">11</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">12</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">13</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">14</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">15</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">16</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">17</span>
+                        <span class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">18</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">19</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">20</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">21</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">22</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">23</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">24</span>
+                        <span class="p-2 bg-secondary text-white rounded-lg cursor-pointer">25</span><span
+                            class="p-2 bg-primary text-white rounded-lg cursor-pointer">26</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">27</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">28</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">29</span><span
+                            class="p-2 hover:bg-surface-container rounded-lg cursor-pointer">30</span><span
+                            class="p-2 opacity-30">1</span>
+                    </div>
+                    <div class="mt-8 space-y-3">
+                        <div class="flex items-center gap-2 text-xs font-medium"><span
+                                class="w-3 h-3 bg-secondary rounded-full"></span> PTM Day</div>
+                        <div class="flex items-center gap-2 text-xs font-medium"><span
+                                class="w-3 h-3 bg-primary rounded-full"></span> Holiday/Festival</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 9. Admission -->
+    <section class="py-section-gap bg-surface relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 -skew-y-6 origin-top-right transform translate-y-24"></div>
+        <div
+            class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-gutter relative z-10">
+            <div class="reveal">
+                <h3 class="font-headline-lg text-primary mb-6">Join the CMS Family</h3>
+                <p class="text-on-surface-variant mb-10">Securing your child's future is a 4-step simple process. We
+                    guide you at every stage of the journey.</p>
+                <div class="space-y-8 mb-12">
+                    <div class="flex gap-6">
+                        <div
+                            class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">
+                            1</div>
+                        <div>
+                            <p class="font-bold">Online Inquiry</p>
+                            <p class="text-sm text-on-surface-variant">Fill the form or call us to book a campus tour.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div
+                            class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">
+                            2</div>
+                        <div>
+                            <p class="font-bold">Entrance Assessment</p>
+                            <p class="text-sm text-on-surface-variant">A friendly interaction to understand the child's
+                                aptitude.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div
+                            class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">
+                            3</div>
+                        <div>
+                            <p class="font-bold">Document Submission</p>
+                            <p class="text-sm text-on-surface-variant">Birth certificate, Aadhaar, Transfer Certificate,
+                                etc.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div
+                            class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">
+                            4</div>
+                        <div>
+                            <p class="font-bold">Fee Payment</p>
+                            <p class="text-sm text-on-surface-variant">Secure the seat with the initial admission fee.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/80 backdrop-blur p-6 rounded-2xl border border-outline-variant/30">
+                    <p class="font-bold mb-3 flex items-center gap-2"><span
+                            class="material-symbols-outlined text-secondary">verified</span> Required Documents:</p>
+                    <ul class="text-sm text-on-surface-variant grid grid-cols-2 gap-2">
+                        <li>• Birth Certificate</li>
+                        <li>• 4 Passport Size Photos</li>
+                        <li>• Parent's ID Proof</li>
+                        <li>• Child's Aadhaar Card</li>
+                        <li>• Previous Report Card</li>
+                        <li>• Transfer Certificate (TC)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="reveal">
+                <div class="bg-white p-8 rounded-3xl shadow-2xl border border-outline-variant/20">
+                    <h4 class="font-headline-md text-on-surface mb-2">Admission Enquiry</h4>
+                    <p class="text-sm text-on-surface-variant mb-8">Our admission counselors will call you within 24
+                        hours.</p>
+                    <form class="space-y-4">
+                        <div>
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">Student
+                                Name</label>
+                            <input
+                                class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary py-3"
+                                placeholder="Full Name" type="text" />
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">Class
+                                    Seeking</label>
+                                <select
+                                    class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary py-3">
+                                    <option>Select Class</option>
+                                    <option>Nursery</option>
+                                    <option>Grade I</option>
+                                    <option>Grade VI</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">Parent
+                                    Contact</label>
+                                <input
+                                    class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary py-3"
+                                    placeholder="Mobile Number" type="tel" />
+                            </div>
+                        </div>
+                        <div>
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">Parent
+                                Name</label>
+                            <input
+                                class="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary py-3"
+                                placeholder="Guardian's Name" type="text" />
+                        </div>
+                        <button
+                            class="w-full py-4 bg-primary text-white font-bold rounded-xl shadow-lg hover:bg-primary-container transition-all"
+                            type="submit">Submit Enquiry</button>
+                    </form>
+                    <div class="mt-8 pt-8 border-t border-outline-variant/30 text-center">
+                        <p class="text-sm text-on-surface-variant mb-4">Or chat directly with our desk</p>
+                        <button
+                            class="flex items-center justify-center gap-2 w-full py-3 bg-[#25D366] text-white font-bold rounded-xl shadow hover:bg-[#128C7E] transition-all">
+                            <span class="material-symbols-outlined">chat</span> WhatsApp Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 10. Gallery -->
+    <section class="py-section-gap bg-surface-container-lowest overflow-hidden">
+        <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+            <div class="text-center mb-12 reveal">
+                <h3 class="font-headline-lg text-primary mb-4">Life at City Montessori School</h3>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <button class="px-6 py-2 bg-primary text-white rounded-full text-sm font-bold">All</button>
+                    <button
+                        class="px-6 py-2 hover:bg-surface-container rounded-full text-sm font-bold transition-all">Sports</button>
+                    <button
+                        class="px-6 py-2 hover:bg-surface-container rounded-full text-sm font-bold transition-all">Events</button>
+                    <button
+                        class="px-6 py-2 hover:bg-surface-container rounded-full text-sm font-bold transition-all">Academics</button>
+                    <button
+                        class="px-6 py-2 hover:bg-surface-container rounded-full text-sm font-bold transition-all">Campus</button>
+                </div>
+            </div>
+            <div class="masonry-grid reveal">
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="A candid photo of diverse students laughing and studying together in a brightly lit school hallway. The scene represents friendship, community, and active learning in a premium educational setting with modern architectural details."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgLYrbflTnhoDRmQUzfSDxFuiWP4BWCIRhFLYjPNbVldHUJKyLrwC7dCwE6nqmh0SQeArfHHjszlhuKiE1RWAYc6WFgF81B53tVpZdHvLt1JnhqCvB8ebnKuZUVzdeHP5HDLCkbbUEFGobLkbNLBI71fOQ_eIjOlt53Q6elj02OmoFDpvy_Q9Ifey2xU6Qzjnn0IxCZoDbmMpCXeNfV01cqvbYvLqZsQUcO11u7JQB872xBnLV19UrA2VAthTMByquQ50XSFbQzTY" />
+                </div>
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="A focused classroom scene where a teacher is explaining a complex math concept on a digital smartboard. Students are engaged and listening intently, illustrating the high-quality, tech-enabled education provided by the school."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJyqmR47wt7w7dB2VtWpRuHf1mYlRU434cv8hpMp6Jaatmkv9BZodxdbgOIkrRd6FZbf_JLD867a3ywZYwxyStu7hzFRB_sv3YqoyTIAzEBj1UBB3tCbhm20ZSAwUesE_1SI0CGu7a4MInLVGTmhPbUcrOdSSFrExFaW4IwfdrzbjfxASYSJpx6pmRkqOF7DCbQkG46dqffEhGpJqUECuyUklbUK_1LnB7CmzoGqM390nYx-NbzAYCIyaOMgnjcXguPtNahGzb0G4" />
+                </div>
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Elementary students playing a game of football on a lush green sports field at school. The bright sun and dynamic motion capture the joy of physical activity and team spirit in a healthy learning environment."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmwSSCx9l79cRnO5CU8EKUDFMmdpD50CauIrgTFTcvAvw7MIjcP23wOX0glrQKXm0SHeJh_80rgGW0RgHkNQRInwNdbBbc1eb3P664n1_tAQ5OrKyjrzSVgujcM-l2H6wUgdUcjGnegPaob8FhDyWxEZqmdVmmkHP0xNswPWn8bim333wICpeveBxZgzotV9Vvp5DFFkXs0G-A78C95OEdC29HkkwumP7Rg_ysocoYQzr4UYnIOw1-Lsi_Kpv7qI4VKVQbjQt7GiM" />
+                </div>
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="A group of students performing a traditional Indian dance on a grand school stage decorated with colorful lights for an annual day celebration. The scene is festive, highlighting the school's commitment to cultural heritage and performing arts."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWLOi9EF1RIevzwlGhUphINBFgJmbTFViiBn63ojDmZi9ae5wg8FYCqadS9wRRstMCcEKvrImat0DA9k2VHthzw2-xE4ji47xfuRSQYEwLYnreSJ2DRrC8Kql5EsROS2TRrCvLnf6hnhYA38UA_ZI2e9F-bxXgaRJDzqq2bEFr-X2rN6GBmAaALw-kWQXSWTs8DRRuVysvfQg9bU5_D_z1P2SJfkWgE8mtDk6ci73oka3CU2IiXwMMdxSszRXR_0dKH49ZrbmCUog" />
+                </div>
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Students working collaboratively on a science project in a well-equipped laboratory. They are looking at samples through microscopes, reflecting an inquiry-based and hands-on academic approach."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvzFKZug_6K8PtH8ojN8NSkhp0UCLC4WDTMyDuHDx7XK5ypHgdW7knCwwbjb6WwfI6cEaBqj4qKbPe77hA3tfRCGi7Ej0Q_BiUnRmxN8dNbtq-bS9noJeJ2qMb6HbZmBbzO5uYybODZg4pOSuVMsfgppb7AzSE0g_O7Ue06htoex3FH5SRdSkJo9F3KGSrCsJqXPIxmK3W2BEfV4S9EdkxfXsc4bSdtdmthgHaKNhoXzMVkAC9hHGZ3K3A4M-ntYIaM5F6BlER68g" />
+                </div>
+                <div class="masonry-item overflow-hidden rounded-2xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Graduating students throwing their caps in the air in front of the iconic school building. The blue sky and beaming smiles represent success, achievement, and the beginning of a promising future."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAdspHtnr3HfiYkjKwQEv3bXsqvYhBz_vV9zvcZg5oylQyRWm4vJNysuFRC6rNW2FoxV9VfnNZp4rvOAyYYHrjtHyUr9KaYRwnV6BkiMul2yNnbFII8-anGcIO2O3CDE2cXAaDQMKcMwERqshHfuKAdokAUC6d5eQvv5HmR9kHpHKw3elZP7ZAEXSbUixdaMimupsYe-0Ca18KGoRwQBcNzeBhNvTIhS6K7MoRnps4Oq0O3kOKk9Q-HrZbu8zPf5HgnGBJC7SUuDs" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 11. Testimonials -->
+    <section class="py-section-gap bg-surface">
+        <div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+            <h3 class="font-headline-lg text-primary text-center mb-16 reveal">What Parents Say</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-secondary-container mb-4">
+                            <span class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant italic mb-8">"Choosing City Montessori School was
+                            the best
+                            decision for my daughter. The academic rigor combined with sports and arts development is
+                            unmatched in Patna City."</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-surface-container overflow-hidden">
+                            <img alt="Rajesh Sharma"
+                                data-alt="A professional headshot of an Indian father in his 40s, looking confident and smiling. He is wearing a formal blue shirt, representing a trustworthy and satisfied parent testimonial in a light-mode corporate design."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3ueIQGCDecIxHcTuBfFoRTvmu__xYOAo49-KZuya0jxQODDTuhQwsPh3PZSP_dGSP3hZuGIBJ3zcVV5dQq9bDB1KTR_lTZiNgxQ76lGy-PK0BMtI_kbUTewitdhraBDAka5Xjur_gxAPDenEov_OtA_dFZBWGl7QN_uZS_owxZAcUy4BQwqbHDUqKVW2ailFGXpgp0tfAOyQqQ63Wyw7xzhgkBk144XoA3UWN-BYOP_znghvDuFDFqUUODFM8vDbFtBaKQPfkms4" />
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary">Rajesh Sharma</p>
+                            <p class="text-xs text-on-surface-variant">Parent of Grade VII student</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-secondary-container mb-4">
+                            <span class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant italic mb-8">"The smart classrooms and
+                            extracurricular activities have really helped my daughter bloom. She is more confident and
+                            expressive than ever."</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-surface-container overflow-hidden">
+                            <img alt="Mrs. Priya Mehta"
+                                data-alt="A portrait of an Indian mother smiling warmly, wearing a professional outfit. She looks happy and content, representing a testimonial for the school's impact on her child's development."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiATh3yGA5Z4Ol6I1F2p7-Jq5D21b3ggbqSSV040EaYbk8-XpbUwxfwBSijXWYWFgUq0equJgZzJfT8ymO3UFe0uxBC1pRfzdpJ8imIyDOMXX0SDTIAhZRrJoppbnbC51TwkNCUPsm66d13ja5MAo6IILPSIWngTwPjv-OwEJMQ049SiFuaiqCDPkE6gYmKUXbhqsz6PJWBkEMStQfgxPcEivhV_rkUY8J430h_8ixfyBkY5dtOeMkJIvNhKMpncJ47NJKorz3EOo" />
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary">Mrs. Priya Mehta</p>
+                            <p class="text-xs text-on-surface-variant">Parent of Grade IV student</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div
+                    class="reveal p-8 bg-white rounded-3xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-secondary-container mb-4">
+                            <span class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span><span
+                                class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant italic mb-8">"Impressive infrastructure and very
+                            dedicated teachers. The online parent portal keeps me updated about every detail of my
+                            child's day."</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-surface-container overflow-hidden">
+                            <img alt="Suresh Patel"
+                                data-alt="A smiling Indian man in his late 30s with a professional appearance, representing a satisfied parent. The clean, bright aesthetic of the photo aligns with the corporate school website's theme."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzmpXvi8qoWVc_AOd57WHCveZrYWgLIlo4EPiBjTWe7gzLMhp9AVv_NBYncDP5HydkzYrdchlFjFsN85E7tu6pBreU3aCjMaAphTKhnhLu3UNp_46b-AnWIlpVvkd5uguVkgAr8B1qt09I5INyVB-aY-0G3EdcOKwdWqYmwdDjzdtOCU6VSO2qkXh0VtCQDyn17MOSEU9gpvyEJGo36QF30qP_OsdplftcBHDfd0oBNkeRk6FNgZRO1M6YKje5uXKDdAo5CMvA3nA" />
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary">Suresh Patel</p>
+                            <p class="text-xs text-on-surface-variant">Parent of Grade IX student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 12. Contact & Location -->
+    <section class="py-section-gap bg-surface-container-low">
+        <div
+            class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-gutter">
+            <div class="reveal">
+                <h3 class="font-headline-lg text-primary mb-8">Get In Touch</h3>
+                <div class="space-y-8">
+                    <div class="flex items-start gap-4">
+                        <span
+                            class="material-symbols-outlined text-primary bg-primary/10 p-3 rounded-full">location_on</span>
+                        <div>
+                            <p class="font-bold">Our Campus</p>
+                            <p class="text-on-surface-variant">Chowk, Patna City, Patna, Bihar - 800008</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary bg-primary/10 p-3 rounded-full">call</span>
+                        <div>
+                            <p class="font-bold">Contact Numbers</p>
+                            <p class="text-on-surface-variant">+91 98765 43210 | +91 712 2548XXX</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary bg-primary/10 p-3 rounded-full">mail</span>
+                        <div>
+                            <p class="font-bold">Official Email</p>
+                            <p class="text-on-surface-variant">admissions@cmspatnacity.org</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <p class="font-bold mb-6">Follow Our Journey</p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 bg-white shadow-sm rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#"><span class="material-symbols-outlined text-xl">public</span></a>
+                        <a class="w-10 h-10 bg-white shadow-sm rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#"><span class="material-symbols-outlined text-xl">share</span></a>
+                        <a class="w-10 h-10 bg-white shadow-sm rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                            href="#"><span class="material-symbols-outlined text-xl">videocam</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal rounded-3xl overflow-hidden shadow-lg border-4 border-white h-[400px]">
+                <div class="w-full h-full bg-surface-container relative">
+                    <!-- Placeholder for Map with Saffron Pin -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-secondary text-5xl mb-2"
+                                style="font-variation-settings: 'FILL' 1;">location_on</span>
+                            <p class="font-bold text-primary">City Montessori School, Patna City</p>
+                            <p class="text-xs text-on-surface-variant">View on Google Maps</p>
+                        </div>
+                    </div>
+                    <!-- Mock Map pattern -->
+                    <div class="w-full h-full opacity-20 pointer-events-none"
+                        style="background-image: radial-gradient(#002886 1px, transparent 1px); background-size: 20px 20px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 13. Floating Actions -->
+    <div class="fixed bottom-8 right-8 z-[100] flex flex-col gap-4">
+        <button
+            class="w-12 h-12 bg-white text-primary rounded-full shadow-xl flex items-center justify-center opacity-0 translate-y-4 transition-all"
+            id="backToTop">
+            <span class="material-symbols-outlined">arrow_upward</span>
+        </button>
+        <button
+            class="w-16 h-16 bg-[#25D366] text-white rounded-full shadow-2xl flex items-center justify-center animate-pulse">
+            <span class="material-symbols-outlined text-3xl">chat</span>
+        </button>
+    </div>
+    <!-- 13b. Popup -->
+    <div class="fixed inset-0 z-[200] hidden flex items-center justify-center p-margin-mobile" id="admissionPopup">
+        <div class="absolute inset-0 bg-on-background/60 backdrop-blur-sm"></div>
+        <div
+            class="bg-white rounded-3xl p-8 max-w-md w-full relative z-10 shadow-2xl scale-95 opacity-0 transition-all duration-500">
+            <button class="absolute top-4 right-4 text-on-surface-variant hover:text-primary transition-colors"
+                onclick="closePopup()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="text-center">
+                <div
+                    class="w-20 h-20 bg-secondary-container/10 text-secondary-container rounded-full flex items-center justify-center mx-auto mb-6">
+                    <span class="material-symbols-outlined text-4xl">school</span>
+                </div>
+                <h3 class="font-headline-md text-primary mb-2">Admission Open for 2025–26!</h3>
+                <p class="text-on-surface-variant mb-8">Register now to secure a seat for your child in the best school
+                    in Patna City. Limited vacancies remaining.</p>
+                <button class="w-full py-4 bg-primary text-white font-bold rounded-xl shadow-lg mb-3">Reserve My Seat
+                    Now</button>
+                <p class="text-[10px] uppercase font-bold text-on-surface-variant opacity-60">Scholarship opportunities
+                    available</p>
+            </div>
+        </div>
+    </div>
+    <!-- 14. Footer -->
+    <footer class="bg-primary text-on-primary">
+        <div
+            class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max-width mx-auto">
+            <div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div
+                        class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-primary font-bold text-lg">
+                        C</div>
+                    <h2 class="font-headline-md font-bold text-on-primary">City Montessori School</h2>
+                </div>
+                <p class="text-sm text-on-primary/80 leading-relaxed">
+                    Empowering minds, enriching lives. We strive to provide a holistic education that prepares children
+                    for the challenges of tomorrow while rooting them in today's values.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-secondary-fixed">Quick Links</h4>
+                <ul class="space-y-4 text-sm text-on-primary/80">
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">About Our School</a>
+                    </li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Mandatory
+                            Disclosure</a></li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Privacy Policy</a></li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Careers</a></li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Alumni Portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-secondary-fixed">Academics</h4>
+                <ul class="space-y-4 text-sm text-on-primary/80">
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Pre-Primary Section</a>
+                    </li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">CBSE Curriculum</a>
+                    </li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Annual Calendar</a>
+                    </li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Library &amp;
+                            Resources</a></li>
+                    <li><a class="hover:text-on-primary hover:underline transition-all" href="#">Student Council</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-secondary-fixed">Contact</h4>
+                <ul class="space-y-4 text-sm text-on-primary/80">
+                    <li class="flex items-start gap-2"><span class="material-symbols-outlined text-sm">call</span> +91
+                        98765 43210</li>
+                    <li class="flex items-start gap-2"><span class="material-symbols-outlined text-sm">mail</span>
+                        info@cmspatnacity.org</li>
+                    <li class="flex items-start gap-2"><span
+                            class="material-symbols-outlined text-sm">location_on</span> Chowk, Patna City</li>
+                    <li class="flex items-start gap-2"><span class="material-symbols-outlined text-sm">schedule</span>
+                        Mon - Sat: 7:30 - 14:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/10 py-8 px-margin-mobile">
+            <div
+                class="max-w-container-max-width mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-center">
+                <p class="text-sm text-on-primary/60">© 2025 City Montessori School, Patna City. Empowering Minds,
+                    Enriching
+                    Lives.</p>
+                <div class="flex items-center gap-2 text-sm text-on-primary/60">
+                    Managed by <span class="text-white font-bold tracking-tight">VidyaOS Platform</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Intersection Observer for Reveal Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Popup Logic
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const popup = document.getElementById('admissionPopup');
+                const content = popup.querySelector('div:last-child');
+                popup.classList.remove('hidden');
+                setTimeout(() => {
+                    content.classList.remove('scale-95', 'opacity-0');
+                    content.classList.add('scale-100', 'opacity-100');
+                }, 10);
+            }, 3000);
+        });
+
+        function closePopup() {
+            const popup = document.getElementById('admissionPopup');
+            const content = popup.querySelector('div:last-child');
+            content.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                popup.classList.add('hidden');
+            }, 500);
+        }
+
+        // Back to Top Logic
+        const btt = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                btt.classList.remove('opacity-0', 'translate-y-4');
+                btt.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                btt.classList.add('opacity-0', 'translate-y-4');
+                btt.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+        btt.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+    <script src="switcher.js"></script>
+</body>
+
+</html>
